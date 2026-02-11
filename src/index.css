@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Nunito:wght@400;700&display=swap');
+
+:root {
+  --color-love-red: #ff3366;
+  --color-soft-pink: #ffe6eb;
+  --color-deep-rose: #c21e56;
+  --color-white: #ffffff;
+  --font-heading: 'Dancing Script', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-soft-pink);
+  color: var(--color-deep-rose);
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: radial-gradient(circle at 50% 50%, #ffe6eb 0%, #ffcdd2 100%);
+}
+
+#root {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--color-love-red);
+}
+
+button {
+  font-family: var(--font-body);
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-size: 1.2rem;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  background-color: var(--color-love-red);
+  color: var(--color-white);
+  box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 51, 102, 0.4);
+  background-color: var(--color-deep-rose);
+}
